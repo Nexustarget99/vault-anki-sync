@@ -1,0 +1,22 @@
+# Copy this file, name the copy config.toml and fill in your values.
+# config.toml stays on your computer. Git ignores it.
+
+# The folder of your Obsidian vault. ~ is your home folder.
+vault = "~/Documents/My Vault"
+
+# The deck, the note type and the tag in Anki are named after this.
+# Letters, digits, spaces and hyphens.
+# If you sync several vaults, give each one its own name. Otherwise syncing one
+# deletes the cards of the other.
+# Choose it before the first sync. The script finds its cards through this name.
+name = "Vault"
+
+# Folders whose notes never go to Anki, as paths inside the vault.
+excluded = [
+    "Templates",
+    "Private/Journal",
+]
+
+# The most cards one note can have.
+# Choose it before the first sync. It can't be changed afterwards.
+max_cards = 10

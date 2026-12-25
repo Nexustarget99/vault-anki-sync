@@ -1,0 +1,9 @@
+# Your own settings, with the path of your vault
+config.toml
+
+# Written by Python and pytest
+__pycache__/
+.pytest_cache/
+
+# Your virtual environment
+.venv/
